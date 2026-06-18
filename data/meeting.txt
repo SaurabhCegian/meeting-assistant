@@ -1,0 +1,5 @@
+John: We need to migrate our API to Azure.
+
+Sarah: Security review should happen next week.
+
+Mike: Deployment deadline is July 15.
